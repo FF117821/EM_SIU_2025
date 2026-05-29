@@ -1,0 +1,42 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+*.pb
+.Xil/
+.cache/
+.hw/
+.runs/
+.gen/
+.sim/
+.ip_user_files/
+*.runs/
+*.gen/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+
+# Vitis generated files
+.git.backup*/
+.metadata/
+.ide/
+_ide/
+Debug/
+Release/
+build/
+*.elf
+*.map
+*.o
+*.d
+*.bin
+*.bit
+*.mcs
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp

@@ -1,0 +1,3 @@
+verilog work "E:/MyData/XILINX/RX_EM/RX_EM_SIU/SIU_2025/src/pl/axi_ad4030_24.v"
+verilog work "E:/MyData/XILINX/RX_EM/RX_EM_SIU/SIU_2025/sim/tb_ad4030_continuous_window.v"
+verilog work "D:/AMDDesignTools/2025.2/Vivado/data/verilog/src/glbl.v"

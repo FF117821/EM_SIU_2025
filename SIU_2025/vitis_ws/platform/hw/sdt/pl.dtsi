@@ -1,0 +1,119 @@
+/ {
+	amba_pl: amba_pl {
+		ranges;
+		compatible = "simple-bus";
+		#address-cells = <1>;
+		#size-cells = <1>;
+		firmware-name = "system_wrapper.bit.bin";
+		clocking0: clocking0 {
+			compatible = "xlnx,fclk";
+			assigned-clocks = <&clkc 15>;
+			assigned-clock-rates = <100000000>;
+			#clock-cells = <0>;
+			clock-output-names = "fabric_clk";
+			clocks = <&clkc 15>;
+		};
+		afi0: afi0@f8008000 {
+			status = "okay";
+			compatible = "xlnx,afi-fpga";
+			#address-cells = <1>;
+			reg = <0xF8008000 0x1000>;
+			#size-cells = <0>;
+			xlnx,afi-width = <0>;
+		};
+		axi_ad4030_24_0: axi_ad4030_24@43c10000 {
+			compatible = "xlnx,axi-ad4030-24-1.0";
+			status = "okay";
+			clock-names = "S_AXI_ACLK";
+			xlnx,ip-name = "axi_ad4030_24";
+			xlnx,edk-iptype = "PERIPHERAL";
+			reg = <0x43c10000 0x10000>;
+			clocks = <&clkc 15>;
+			xlnx,name = "axi_ad4030_24_0";
+		};
+		axi_dac_cal_0: axi_dac_cal@43c30000 {
+			compatible = "xlnx,axi-dac-cal-1.0";
+			status = "okay";
+			clock-names = "S_AXI_ACLK";
+			xlnx,ip-name = "axi_dac_cal";
+			xlnx,edk-iptype = "PERIPHERAL";
+			reg = <0x43c30000 0x10000>;
+			clocks = <&clkc 15>;
+			xlnx,name = "axi_dac_cal_0";
+		};
+		axi_data_processing_0: axi_data_processing@43c20000 {
+			compatible = "xlnx,axi-data-processing-1.0";
+			interrupts = < 0 29 4 >;
+			interrupt-parent = <&intc>;
+			xlnx,ip-name = "axi_data_processing";
+			reg = <0x43c20000 0x10000>;
+			xlnx,hotplug-poll-clks = <100000>;
+			clocks = <&clkc 15>;
+			xlnx,edk-iptype = "PERIPHERAL";
+			status = "okay";
+			clock-names = "S_AXI_ACLK";
+			interrupt-names = "hot_plug_irq";
+			xlnx,name = "axi_data_processing_0";
+		};
+		axi_dma_0: dma@43c40000 {
+			compatible = "xlnx,axi-dma-7.1" , "xlnx,axi-dma-1.00.a";
+			xlnx,s2mm-data-width = <0x20>;
+			xlnx,mm2s-burst-size = <16>;
+			xlnx,m-axi-mm2s-data-width = <32>;
+			xlnx,num-s2mm-channels = <1>;
+			xlnx,dlytmr-resolution = <125>;
+			xlnx,sg-length-width = <16>;
+			xlnx,prmry-is-aclk-async = <0>;
+			xlnx,include-s2mm-sf = <1>;
+			#dma-cells = <1>;
+			xlnx,ip-name = "axi_dma";
+			xlnx,single-interface = <0>;
+			xlnx,sg-include-stscntrl-strm = <0>;
+			xlnx,include-s2mm-dre = <0>;
+			reg = <0x43c40000 0x10000>;
+			xlnx,addr-width = <32>;
+			xlnx,include-s2mm = <1>;
+			clocks = <&clkc 15>, <&clkc 15>, <&clkc 15>;
+			xlnx,s-axis-s2mm-tdata-width = <32>;
+			xlnx,micro-dma = <0>;
+			xlnx,increase-throughput = <0>;
+			xlnx,mm2s-data-width = <0x20>;
+			xlnx,addrwidth = <0x20>;
+			xlnx,sg-use-stsapp-length = <0>;
+			xlnx,m-axis-mm2s-tdata-width = <32>;
+			xlnx,edk-iptype = "PERIPHERAL";
+			xlnx,s2mm-burst-size = <16>;
+			xlnx,m-axi-s2mm-data-width = <32>;
+			xlnx,num-mm2s-channels = <1>;
+			xlnx,enable-multi-channel = <0>;
+			status = "okay";
+			xlnx,include-mm2s-sf = <1>;
+			clock-names = "m_axi_mm2s_aclk" , "m_axi_s2mm_aclk" , "s_axi_lite_aclk";
+			xlnx,include-mm2s = <1>;
+			xlnx,include-mm2s-dre = <0>;
+			xlnx,name = "axi_dma_0";
+			dma_channel_43c40000: dma-channel@43c40000 {
+				xlnx,datawidth = <0x20>;
+				xlnx,device-id = <0x0>;
+				compatible = "xlnx,axi-dma-mm2s-channel";
+				dma-channels = <0x1>;
+			};
+			dma_channel_43c40030: dma-channel@43c40030 {
+				xlnx,datawidth = <0x20>;
+				xlnx,device-id = <0x0>;
+				compatible = "xlnx,axi-dma-s2mm-channel";
+				dma-channels = <0x1>;
+			};
+		};
+		axi_uart_485_siu_0: axi_uart_485_siu@43c00000 {
+			compatible = "xlnx,axi-uart-485-siu-1.0";
+			status = "okay";
+			clock-names = "S_AXI_ACLK";
+			xlnx,ip-name = "axi_uart_485_siu";
+			xlnx,edk-iptype = "PERIPHERAL";
+			reg = <0x43c00000 0x10000>;
+			clocks = <&clkc 15>;
+			xlnx,name = "axi_uart_485_siu_0";
+		};
+	};
+};

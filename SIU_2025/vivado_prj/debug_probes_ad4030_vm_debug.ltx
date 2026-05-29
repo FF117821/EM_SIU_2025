@@ -1,0 +1,388 @@
+{
+    "ltx_root": {
+        "version": 4,
+        "minor": 0,
+        "ltx_data": [
+            {
+                "name": "EDA_PROBESET",
+                "active": true,
+                "debug_cores": [
+                    {
+                        "type": "XSDB_V3",
+                        "name": "dbg_hub",
+                        "spec": "labtools_xsdbm_v3",
+                        "clk_input_freq_hz": "100000000"
+                    },
+                    {
+                        "type": "ILA_V3",
+                        "name": "system_i/ila_ad4030_axis",
+                        "spec": "labtools_ila_v6",
+                        "ipName": "ila",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 0,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "EE0B2DBE7B6A54109762D464C770F18F",
+                        "pins": [
+                            {
+                                "name": "probe0",
+                                "id": 0,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 7,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "system_i/concat_b_sdo_dout",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "system_i/concat_b_sdo_dout[7]"
+                                            },
+                                            {
+                                                "name": "system_i/concat_b_sdo_dout[6]"
+                                            },
+                                            {
+                                                "name": "system_i/concat_b_sdo_dout[5]"
+                                            },
+                                            {
+                                                "name": "system_i/concat_b_sdo_dout[4]"
+                                            },
+                                            {
+                                                "name": "system_i/concat_b_sdo_dout[3]"
+                                            },
+                                            {
+                                                "name": "system_i/concat_b_sdo_dout[2]"
+                                            },
+                                            {
+                                                "name": "system_i/concat_b_sdo_dout[1]"
+                                            },
+                                            {
+                                                "name": "system_i/concat_b_sdo_dout[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "id": 1,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "system_i/CS_ADC",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe2",
+                                "id": 2,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "system_i/SCK_ADC",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe3",
+                                "id": 3,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 2,
+                                "portIndex": 3,
+                                "nets": [
+                                    {
+                                        "name": "system_i/SW8_ADDR",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "system_i/SW8_ADDR[2]"
+                                            },
+                                            {
+                                                "name": "system_i/SW8_ADDR[1]"
+                                            },
+                                            {
+                                                "name": "system_i/SW8_ADDR[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe4",
+                                "id": 4,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 4,
+                                "nets": [
+                                    {
+                                        "name": "system_i/axi_ad4030_24_0_vm_debug_valid",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe5",
+                                "id": 5,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 47,
+                                "portIndex": 5,
+                                "nets": [
+                                    {
+                                        "name": "system_i/axi_ad4030_24_0_vm_debug_pair",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[47]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[46]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[45]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[44]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[43]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[42]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[41]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[40]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[39]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[38]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[37]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[36]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[35]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[34]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[33]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[32]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[31]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[30]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[29]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[28]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[27]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[26]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[25]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[24]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[23]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[22]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[21]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[20]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[19]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[18]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[17]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[16]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[15]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[14]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[13]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[12]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[11]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[10]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[9]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[8]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[7]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[6]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[5]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[4]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[3]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[2]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[1]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_pair[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe6",
+                                "id": 6,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 6,
+                                "nets": [
+                                    {
+                                        "name": "system_i/CNV_ADC",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe7",
+                                "id": 7,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 7,
+                                "nets": [
+                                    {
+                                        "name": "system_i/A_BUSY_SCKOUT",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe8",
+                                "id": 8,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 8,
+                                "nets": [
+                                    {
+                                        "name": "system_i/B_BUSY_SCKOUT",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe9",
+                                "id": 9,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 2,
+                                "portIndex": 9,
+                                "nets": [
+                                    {
+                                        "name": "system_i/axi_ad4030_24_0_vm_debug_ch",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_ch[2]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_ch[1]"
+                                            },
+                                            {
+                                                "name": "system_i/axi_ad4030_24_0_vm_debug_ch[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

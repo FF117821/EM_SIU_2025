@@ -1,0 +1,7 @@
+//arch = zynq; split = false; format = BIN
+the_ROM_image:
+{
+	[bootloader]E:\MyData\XILINX\RX_EM\RX_EM_SIU\SIU_2025\vitis_ws\siu_platform\export\siu_platform\sw\boot\fsbl.elf
+	E:\MyData\XILINX\RX_EM\RX_EM_SIU\SIU_2025\vivado_prj\SIU_2025.runs\impl_1\system_wrapper.bit
+	E:\MyData\XILINX\RX_EM\RX_EM_SIU\SIU_2025\vitis_ws\siu_fw\build\siu_fw.elf
+}

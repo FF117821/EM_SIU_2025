@@ -1,0 +1,119 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.28019",
+   "Default View_TopLeft":"1748,819",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 5 -x 2680 -y 1140 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 5 -x 2680 -y 1160 -defaultsOSRD
+preplace port port-id_UART_485_RX -pg 1 -lvl 0 -x -40 -y 760 -defaultsOSRD
+preplace port port-id_RST_ADC -pg 1 -lvl 5 -x 2680 -y 80 -defaultsOSRD
+preplace port port-id_CNV_ADC -pg 1 -lvl 5 -x 2680 -y 40 -defaultsOSRD
+preplace port port-id_CS_ADC -pg 1 -lvl 5 -x 2680 -y 60 -defaultsOSRD
+preplace port port-id_SDI_ADC -pg 1 -lvl 5 -x 2680 -y 120 -defaultsOSRD
+preplace port port-id_SCK_ADC -pg 1 -lvl 5 -x 2680 -y 100 -defaultsOSRD
+preplace port port-id_A_BUSY_SCKOUT -pg 1 -lvl 0 -x -40 -y 20 -defaultsOSRD
+preplace port port-id_B_BUSY_SCKOUT -pg 1 -lvl 0 -x -40 -y 120 -defaultsOSRD
+preplace port port-id_A_SDO0 -pg 1 -lvl 0 -x -40 -y 40 -defaultsOSRD
+preplace port port-id_B_SDO0 -pg 1 -lvl 0 -x -40 -y 140 -defaultsOSRD
+preplace port port-id_A_SDO1 -pg 1 -lvl 0 -x -40 -y 60 -defaultsOSRD
+preplace port port-id_A_SDO2 -pg 1 -lvl 0 -x -40 -y 80 -defaultsOSRD
+preplace port port-id_A_SDO3 -pg 1 -lvl 0 -x -40 -y 100 -defaultsOSRD
+preplace port port-id_B_SDO1 -pg 1 -lvl 0 -x -40 -y 160 -defaultsOSRD
+preplace port port-id_B_SDO2 -pg 1 -lvl 0 -x -40 -y 180 -defaultsOSRD
+preplace port port-id_B_SDO3 -pg 1 -lvl 0 -x -40 -y 200 -defaultsOSRD
+preplace port port-id_IO_CS -pg 1 -lvl 5 -x 2680 -y 640 -defaultsOSRD
+preplace port port-id_IO_SCK -pg 1 -lvl 5 -x 2680 -y 660 -defaultsOSRD
+preplace port port-id_IO_SI -pg 1 -lvl 5 -x 2680 -y 680 -defaultsOSRD
+preplace port port-id_IO_SO -pg 1 -lvl 0 -x -40 -y 740 -defaultsOSRD
+preplace port port-id_IO_INT -pg 1 -lvl 0 -x -40 -y 720 -defaultsOSRD
+preplace port port-id_DAC_SYNC -pg 1 -lvl 5 -x 2680 -y 910 -defaultsOSRD
+preplace port port-id_DAC_SCK -pg 1 -lvl 5 -x 2680 -y 930 -defaultsOSRD
+preplace port port-id_DAC_SDI -pg 1 -lvl 5 -x 2680 -y 950 -defaultsOSRD
+preplace port port-id_DAC_SDO -pg 1 -lvl 0 -x -40 -y 1250 -defaultsOSRD
+preplace port port-id_DAC_LDAC -pg 1 -lvl 5 -x 2680 -y 970 -defaultsOSRD
+preplace port port-id_DAC_RST -pg 1 -lvl 5 -x 2680 -y 990 -defaultsOSRD
+preplace portBus SW8_ADDR -pg 1 -lvl 5 -x 2680 -y 20 -defaultsOSRD
+preplace inst ps7_0 -pg 1 -lvl 1 -x 350 -y 1150 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 1 -x 350 -y 870 -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 2 -x 930 -y 950 -defaultsOSRD
+preplace inst axi_uart_485_siu_0 -pg 1 -lvl 3 -x 1470 -y 1120 -defaultsOSRD
+preplace inst axi_data_processing_0 -pg 1 -lvl 3 -x 1470 -y 670 -defaultsOSRD
+preplace inst axi_dac_cal_0 -pg 1 -lvl 3 -x 1470 -y 950 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 2 -x 930 -y 470 -defaultsOSRD
+preplace inst axis_tkeep_const -pg 1 -lvl 1 -x 350 -y -110 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 1 -x 350 -y 70 -defaultsOSRD
+preplace inst axis_ad4030_dma_fifo -pg 1 -lvl 4 -x 2090 -y -120 -defaultsOSRD
+preplace inst axi_ad4030_24_0 -pg 1 -lvl 4 -x 2090 -y 480 -defaultsOSRD
+preplace netloc A_BUSY_SCKOUT_1 1 0 4 50 270 N 270 NJ 270 1840
+preplace netloc A_SDO0_1 1 0 4 70 240 N 240 NJ 240 1850
+preplace netloc A_SDO1_1 1 0 4 20 600 NJ 600 1200 440 1760
+preplace netloc A_SDO2_1 1 0 4 0 610 NJ 610 1210 450 1730
+preplace netloc A_SDO3_1 1 0 4 40 220 N 220 NJ 220 1670
+preplace netloc B_BUSY_SCKOUT_1 1 0 4 60 190 N 190 NJ 190 1860
+preplace netloc B_SDO0_1 1 0 4 30 200 NJ 200 NJ 200 1830
+preplace netloc B_SDO1_1 1 0 4 10 250 NJ 250 NJ 250 1820
+preplace netloc B_SDO2_1 1 0 4 -10 260 NJ 260 NJ 260 1740
+preplace netloc B_SDO3_1 1 0 4 -20 280 NJ 280 NJ 280 1700
+preplace netloc DAC_SDO_1 1 0 3 NJ 1250 NJ 1250 1260J
+preplace netloc IO_INT_1 1 0 3 NJ 720 NJ 720 1240J
+preplace netloc IO_SO_1 1 0 3 NJ 740 NJ 740 1230J
+preplace netloc UART_485_RX_1 1 0 3 -20J 750 NJ 750 1170J
+preplace netloc axi_ad4030_24_0_CNV_ADC 1 4 1 2360 40n
+preplace netloc axi_ad4030_24_0_CS_ADC 1 4 1 2380 60n
+preplace netloc axi_ad4030_24_0_M_AXIS_TDATA 1 3 2 1720 -280 2350
+preplace netloc axi_ad4030_24_0_M_AXIS_TLAST 1 3 2 1870 -260 2310
+preplace netloc axi_ad4030_24_0_M_AXIS_TVALID 1 3 2 1890 -250 2330
+preplace netloc axi_ad4030_24_0_RST_ADC 1 4 1 2370 80n
+preplace netloc axi_ad4030_24_0_SCK_ADC 1 4 1 2400 100n
+preplace netloc axi_ad4030_24_0_SDI_ADC 1 4 1 2410 120n
+preplace netloc axi_ad4030_24_0_SW8_ADDR 1 4 1 2390 20n
+preplace netloc axi_ad4030_24_0_data_coil_id 1 2 3 1290 210 NJ 210 2320
+preplace netloc axi_ad4030_24_0_data_valid_pulse 1 2 3 1300 230 1700 220 2300
+preplace netloc axi_ad4030_24_0_sen_data0 1 2 3 1270 460 1690 740 2360
+preplace netloc axi_ad4030_24_0_sen_data1 1 2 3 1280 470 1680J 750 2310
+preplace netloc axi_ad4030_24_0_sen_data2 1 2 3 1270 1250 NJ 1250 2340
+preplace netloc axi_ad4030_24_0_sen_data3 1 2 3 1290 1240 NJ 1240 2320
+preplace netloc axi_ad4030_24_0_sen_data4 1 2 3 1300 1230 NJ 1230 2300
+preplace netloc axi_ad4030_24_0_sen_data5 1 2 3 1280 1270 NJ 1270 2350
+preplace netloc axi_ad4030_24_0_sen_data6 1 2 3 1210 1280 NJ 1280 2330
+preplace netloc axi_ad4030_24_0_sen_data7 1 2 3 1160 1290 NJ 1290 2290
+preplace netloc axi_dac_cal_0_DAC_LDAC 1 3 2 NJ 970 NJ
+preplace netloc axi_dac_cal_0_DAC_RST 1 3 2 NJ 990 NJ
+preplace netloc axi_dac_cal_0_DAC_SCK 1 3 2 NJ 930 NJ
+preplace netloc axi_dac_cal_0_DAC_SDI 1 3 2 NJ 950 NJ
+preplace netloc axi_dac_cal_0_DAC_SYNC 1 3 2 NJ 910 NJ
+preplace netloc axi_data_processing_0_IO_CS 1 3 2 1670J 760 2370J
+preplace netloc axi_data_processing_0_IO_SCK 1 3 2 1660J 770 2390J
+preplace netloc axi_data_processing_0_IO_SI 1 3 2 1650J 780 2410J
+preplace netloc axi_data_processing_0_gain_transition_active 1 3 1 1720 430n
+preplace netloc axi_data_processing_0_hot_plug_irq 1 0 4 120 1260 NJ 1260 NJ 1260 1640
+preplace netloc axi_dma_0_s_axis_s2mm_tready 1 1 4 710 -290 NJ -290 NJ -290 2410
+preplace netloc axi_uart_485_siu_0_adc_trigger 1 3 1 1710 390n
+preplace netloc axi_uart_485_siu_0_coil_id 1 3 1 1750 410n
+preplace netloc axis_ad4030_dma_fifo_s_axis_tready 1 3 2 1810J -270 2340
+preplace netloc axis_tkeep_const_dout 1 1 1 590 -110n
+preplace netloc proc_sys_reset_0_interconnect_aresetn 1 0 2 100 760 590
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 0 4 120 330 700 330 1180 340 1870
+preplace netloc ps7_0_FCLK_CLK0 1 0 4 80 480 720 650 1250 350 1810
+preplace netloc ps7_0_FCLK_RESET0_N 1 0 2 110 770 580
+preplace netloc axi_ad4030_24_0_M_AXIS 1 3 2 1880 0 2290
+preplace netloc axi_dma_0_M_AXI_S2MM 1 0 3 110 210 NJ 210 1140
+preplace netloc axi_interconnect_0_M00_AXI 1 2 1 1200 910n
+preplace netloc axi_interconnect_0_M01_AXI 1 2 2 1190J 330 NJ
+preplace netloc axi_interconnect_0_M02_AXI 1 2 1 1220 530n
+preplace netloc axi_interconnect_0_M03_AXI 1 2 1 1260 920n
+preplace netloc axi_interconnect_0_M04_AXI 1 1 2 730 340 1130
+preplace netloc axi_mem_intercon_M00_AXI 1 0 2 90 290 580
+preplace netloc axis_ad4030_dma_fifo_M_AXIS 1 1 4 720 -240 NJ -240 NJ -240 2290
+preplace netloc ps7_0_DDR 1 1 4 610J 1220 NJ 1220 1710J 1140 NJ
+preplace netloc ps7_0_FIXED_IO 1 1 4 590J 1210 NJ 1210 1830J 1160 NJ
+preplace netloc ps7_0_M_AXI_GP0 1 1 1 730 810n
+levelinfo -pg 1 -40 350 930 1470 2090 2680
+pagesize -pg 1 -db -bbox -sgen -340 -420 2840 1300
+"
+}
+{
+   "da_ps7_cnt":"1"
+}

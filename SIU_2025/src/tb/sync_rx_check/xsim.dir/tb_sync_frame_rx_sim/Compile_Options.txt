@@ -1,0 +1,1 @@
+-nolog "tb_sync_frame_rx" -s "tb_sync_frame_rx_sim" 

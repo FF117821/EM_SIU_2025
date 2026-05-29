@@ -1,0 +1,1 @@
+"work.tb_ad4030_continuous_window" "work.glbl" -s "busy_snapshot" --log "busy_elab.log" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" -L "xpm" --timescale "1ns/1ps" --debug "typical" --relax 

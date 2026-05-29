@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+E:/MyData/XILINX/RX_EM/RX_EM_SIU/SIU_2025/src/pl/crc8_byte.v,1775833404,verilog,,E:/MyData/XILINX/RX_EM/RX_EM_SIU/SIU_2025/src/pl/sync_frame_rx.v,,crc8_byte,,,,,,,,
+E:/MyData/XILINX/RX_EM/RX_EM_SIU/SIU_2025/src/pl/sync_frame_rx.v,1776940310,verilog,,E:/MyData/XILINX/RX_EM/RX_EM_SIU/SIU_2025/src/tb/tb_sync_frame_rx.v,,sync_frame_rx,,,,,,,,
+E:/MyData/XILINX/RX_EM/RX_EM_SIU/SIU_2025/src/tb/tb_sync_frame_rx.v,1776940477,verilog,,,,tb_sync_frame_rx,,,,,,,,
